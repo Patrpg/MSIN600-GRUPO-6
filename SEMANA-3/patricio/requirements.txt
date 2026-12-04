@@ -1,0 +1,6 @@
+# Entorno de referencia: Python 3.12.14
+numpy==2.5.5
+pandas==2.3.3
+ipython==9.19.1
+ipykernel==7.4.0
+jupyterlab==4.6.6
